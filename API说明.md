@@ -29,6 +29,6 @@
 
 由于日历数据信息比较大，调用者可以根据自己的需要，排除掉某些信息的返回，例如:
 
-`https://api.nextday.im/api/calendar?from=20130401&to=20130403&without=thumbnail,video`
+`http://api.nextday.im/api/calendar?from=20130401&to=20130403&without=thumbnail,video`
 
 这样，返回的日历数据中将不包含缩略图和视频有关的信息。`without` 参数仅对日历数据的第一级属性有效，大小写相关。如果属性名不存在，也不会报错（直接忽略掉）。
