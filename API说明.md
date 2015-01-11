@@ -1,6 +1,6 @@
 获取日历数据只有一个 API，其访问地址和 Query String 如下：
 
-`https://api.nextday.im/api/calendar?from=20130401&to=20130403`
+`http://api.nextday.im/api/calendar?from=20130401&to=20130403`
 
 `from` 和 `to` 分别制定开始日期和结束日期（闭区间）。
 
