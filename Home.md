@@ -4,9 +4,7 @@
 
 在这两年多的时间中，一直有用户希望我们开发 Android 版本，Windows Phone 版本...。不过由于 NextDay 本身是不盈利的，因此我们也没有更多的资源开发其他平台的版本。
 
-随着 NextDay v4.5 的发布，我们也开发了对外的 API，将每天的日历数据公开给其他有兴趣的开发者。使用该 API 需要申请 `Partner Key`，请参见 [如何申请](./如何申请)。
-
-> 我们的朋友 Ami桌面(http://www.amigo.cn/amilauncher/) 获得了本年度 NextDay 日历内容在 Android 桌面、ROM 类应用的独家授权，因此如果您想开发上述类型的应用，我们将不会发放 `Partner Key`。
+随着 NextDay v4.5 的发布，我们也开发了对外的 API，将每天的日历数据公开给其他有兴趣的开发者。使用该 API 需要申请 `Partner Key`，请参见 [如何申请](./如何申请)。但是 NextDay API 的免费授权仅仅针对其他开源和免费的应用。如果你需要在闭源或者商业应用中使用 NextDay API，那么请直接发邮件到 support@nxmix.com ， 商谈商业合作事宜。
 
 1. [访问地址](./访问地址)
 1. [身份验证](./身份验证)
